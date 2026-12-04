@@ -15,4 +15,4 @@ Elles sont lues comme du texte uniquement : aucun script, aucun lien à suivre.
 
 Ajout dans un site : adresse du dépôt, ou d'un seul dossier (…/tree/main/modeles).
 Droit français vérifié au 9 novembre 2026. Ces fiches ne remplacent pas un avis juridique.
-Licence : CC BY 4.0 (voir LICENCE.txt).
+Licence : CC BY 4.0 (texte officiel dans LICENSE, résumé en français dans NOTICE-licence-fr.txt).
